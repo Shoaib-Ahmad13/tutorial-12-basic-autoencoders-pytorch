@@ -1,0 +1,177 @@
+{
+  "classifier_accuracy_on_original_test_images": 0.9894999861717224,
+  "models": {
+    "dense_simple_32": {
+      "description": "Simple dense AE: 784 \u2192 32 \u2192 784",
+      "parameters": 50992,
+      "code_size": 32,
+      "compression": 24.5,
+      "epochs": 30,
+      "test_bce": 0.09129954129457474,
+      "mse": 0.009534966200590134,
+      "psnr": 20.977136611938477,
+      "ssim": 0.8975467085838318,
+      "classifier_accuracy": 0.9513999819755554,
+      "final_train_loss": 0.09242960535829717,
+      "final_val_loss": 0.09324812889099121,
+      "mean_epoch_time_s": 0.7519189234666707,
+      "probes_psnr": {
+        "random noise": 5.121932506561279,
+        "shapes": 13.7382230758667,
+        "inverted digits": 3.2005538940429688
+      }
+    },
+    "dense_deep_32": {
+      "description": "Deep dense AE: 784-512-256-128 \u2192 32",
+      "parameters": 1141296,
+      "code_size": 32,
+      "compression": 24.5,
+      "epochs": 30,
+      "test_bce": 0.08165743947029114,
+      "mse": 0.006723104510456324,
+      "psnr": 22.628725051879883,
+      "ssim": 0.9431694149971008,
+      "classifier_accuracy": 0.9757000207901001,
+      "final_train_loss": 0.07985485959703272,
+      "final_val_loss": 0.08275092393159866,
+      "mean_epoch_time_s": 4.9921067794,
+      "probes_psnr": {
+        "random noise": 6.139606475830078,
+        "shapes": 13.630041122436523,
+        "inverted digits": 2.3276195526123047
+      }
+    },
+    "conv_bottleneck_32": {
+      "description": "Conv AE, dense bottleneck, transposed-conv decoder",
+      "parameters": 241441,
+      "code_size": 32,
+      "compression": 24.5,
+      "epochs": 30,
+      "test_bce": 0.07169916480779648,
+      "mse": 0.0037454538978636265,
+      "psnr": 25.119766235351562,
+      "ssim": 0.9707552790641785,
+      "classifier_accuracy": 0.9854999780654907,
+      "final_train_loss": 0.07145342572602359,
+      "final_val_loss": 0.07303692400455475,
+      "mean_epoch_time_s": 7.613771938833338,
+      "probes_psnr": {
+        "random noise": 5.244668483734131,
+        "shapes": 17.089008331298828,
+        "inverted digits": 1.2491198778152466
+      }
+    },
+    "conv_deep_32": {
+      "description": "Deeper conv AE + batch norm, dense bottleneck",
+      "parameters": 334433,
+      "code_size": 32,
+      "compression": 24.5,
+      "epochs": 30,
+      "test_bce": 0.06787337362766266,
+      "mse": 0.002641938393935561,
+      "psnr": 26.654499053955078,
+      "ssim": 0.9794781804084778,
+      "classifier_accuracy": 0.9872000217437744,
+      "final_train_loss": 0.06732232530658895,
+      "final_val_loss": 0.06905007362365723,
+      "mean_epoch_time_s": 50.605462405433315,
+      "probes_psnr": {
+        "random noise": 5.573814868927002,
+        "shapes": 19.115558624267578,
+        "inverted digits": 3.3275251388549805
+      }
+    },
+    "conv_bottleneck_8": {
+      "description": "Conv bottleneck AE, code 8",
+      "parameters": 90889,
+      "code_size": 8,
+      "compression": 98.0,
+      "epochs": 30,
+      "test_bce": 0.1121712401509285,
+      "mse": 0.016588183119893074,
+      "psnr": 18.862510681152344,
+      "ssim": 0.8528395295143127,
+      "classifier_accuracy": 0.9297000169754028,
+      "final_train_loss": 0.11195006474906748,
+      "final_val_loss": 0.11313112825155258,
+      "mean_epoch_time_s": 7.269665270266675,
+      "probes_psnr": {
+        "random noise": 5.814312934875488,
+        "shapes": 10.667071342468262,
+        "inverted digits": 1.8285377025604248
+      }
+    },
+    "conv_bottleneck_16": {
+      "description": "Conv bottleneck AE, code 16",
+      "parameters": 141073,
+      "code_size": 16,
+      "compression": 49.0,
+      "epochs": 30,
+      "test_bce": 0.08458767086267471,
+      "mse": 0.007683367468416691,
+      "psnr": 22.160240173339844,
+      "ssim": 0.9387108683586121,
+      "classifier_accuracy": 0.9693999886512756,
+      "final_train_loss": 0.08409357068321921,
+      "final_val_loss": 0.08572392910718918,
+      "mean_epoch_time_s": 7.530563939833352,
+      "probes_psnr": {
+        "random noise": 5.615788459777832,
+        "shapes": 12.644654273986816,
+        "inverted digits": 2.095116376876831
+      }
+    },
+    "conv_bottleneck_64": {
+      "description": "Conv bottleneck AE, code 64",
+      "parameters": 442177,
+      "code_size": 64,
+      "compression": 12.25,
+      "epochs": 30,
+      "test_bce": 0.06508715450763702,
+      "mse": 0.0017782278591766953,
+      "psnr": 28.208730697631836,
+      "ssim": 0.9865556359291077,
+      "classifier_accuracy": 0.9886999726295471,
+      "final_train_loss": 0.06505436014912346,
+      "final_val_loss": 0.06619421392679214,
+      "mean_epoch_time_s": 8.067326529633329,
+      "probes_psnr": {
+        "random noise": 5.023825645446777,
+        "shapes": 20.75347137451172,
+        "inverted digits": 0.9292267560958862
+      }
+    },
+    "handout": {
+      "description": "Handout conv AE (7x7x64 feature map, no dense bottleneck)",
+      "parameters": 74497,
+      "code_size": 3136,
+      "compression": 0.25,
+      "epochs": 50,
+      "test_bce": 0.06212355196475983,
+      "mse": 0.0009143615607172251,
+      "psnr": 31.0526065826416,
+      "ssim": 0.9941645264625549,
+      "classifier_accuracy": 0.988099992275238,
+      "final_train_loss": 0.06236867156191306,
+      "final_val_loss": 0.06298935413360596,
+      "mean_epoch_time_s": 33.3955375371,
+      "probes_psnr": {
+        "random noise": 9.719640731811523,
+        "shapes": 29.718095779418945,
+        "inverted digits": 9.154577255249023
+      }
+    }
+  },
+  "worst_case_labels": [
+    0,
+    3,
+    2,
+    2,
+    3,
+    8,
+    0,
+    4,
+    6,
+    3
+  ]
+}
